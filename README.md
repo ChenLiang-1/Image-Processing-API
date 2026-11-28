@@ -25,7 +25,9 @@ GET /images?filename=encenadaport&width=200&height=200
 `
 
 filename: the image file in the 'images/full' folder.
+
 width: width of output image file
+
 height: height of output image file
 
 ## Usage Example
